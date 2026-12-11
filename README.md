@@ -58,5 +58,3 @@ Use the API console's **Try it out** button. Keep the ID returned by the first P
 ## With more time
 
 The first addition would be an idempotency key for creating a transfer. If a client loses the 201 response and retries, this version creates another record. A unique key per customer, saved with the transfer in the same transaction, would let the API return the original result on a matching retry. Authentication and a settlement process would also be needed before connecting real accounts.
-
-All five endpoints and three reports are implemented. The unit and API tests ran locally. Docker and hosted CI execution are pending verification on a Docker host.
